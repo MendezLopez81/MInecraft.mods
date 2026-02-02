@@ -1,0 +1,16 @@
+package minecraftbyexample.mbe10_item_simple;
+
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.Item;
+
+
+public class ItemSimple extends Item
+{
+  static private final int MAXIMUM_NUMBER_OF_REDPANDA = 6; // maximum stack size
+  public ItemSimple()
+  {
+    super(new Item.Properties().maxStackSize(MAXIMUM_NUMBER_OF_REDPANDAS).group(ItemGroup.MISC) // the item will appear on the Miscellaneous tab in creative
+    );
+  }
+}
+*// I am importing the code for items in minecraft and then using it to create a new pack of Red Pandas. 
