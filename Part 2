@@ -1,0 +1,1 @@
+give @p CHOCOLATE_TANGHULU[food={nutrition:4,saturation:2,effects:[{effect:{id:"minecraft:regeneration",amplifier:1,duration:200},probability:1.0f}]}] 1
