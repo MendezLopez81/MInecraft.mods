@@ -1,0 +1,22 @@
+package minecraftbyexample.mbe10_item_simple;
+
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.Item;
+
+
+public class ItemSimple extends Item
+{
+  static private final int MAXIMUM_NUMBER_OF_CHOCOLATE_TANGHULU = 6; // maximum stack size
+  public ItemSimple()
+  {
+ super(newItem.Properties().maxStackSize(MAXIMUM_NUMBER_OF_CHOCOLATE_TANGHULU).group(ItemGroup.MISC) 
+    );
+Public static final RegistryObject<Item>CHOCOLATE_TANGHULU = ITEMS.registor(“chocolate_tanghulu, () -> new Item(new Item.Properties()
+        .food(new FoodComponent.Builder()
+            .hunger(100)
+            .health(100)
+            .saturation(0.6f)
+            .build())));
+}
+  }
+}
